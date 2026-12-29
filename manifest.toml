@@ -5,7 +5,7 @@ name = "Automad"
 description.en = "Flat-file content management system and template engine"
 description.fr = "Système de gestion de contenu de fichiers plats et un moteur de modèles"
 
-version = "2.0.0-beta.59~ynh1"
+version = "2.0.0-beta.80~ynh1"
 
 maintainers = []
 
@@ -51,9 +51,12 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        url = "https://github.com/automadcms/automad-dist/archive/refs/tags/2.0.0-beta.59.tar.gz"
-        sha256 = "a1f35ea9bbbfd4622c76e1f2357996d616ffbef09360637b4d28053e1029bfe4"
+        url = "https://github.com/automadcms/automad-dist/archive/refs/tags/2.0.0-beta.80.tar.gz"
+        sha256 = "0d038a44afe2564046db19a9674ad57f8c2fde76c1841f11700f723741cb4ea8"
+
         autoupdate.strategy = "latest_github_tag"
+        autoupdate.upstream = "https://github.com/automadcms/automad-dist"
+        autoupdate.version_regex="(?P<major>\\d+(\\.\\d+)+)-beta\\.(?P<rev>\\d+)"
 
     [resources.system_user]
 
